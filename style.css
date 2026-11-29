@@ -1,0 +1,214 @@
+.sidebar {
+  background-color: #641c32;
+  min-height: 100vh;
+  padding: 25px;
+}
+.sidebar h2 {
+  color: #f5e6d3;
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.sidebar .nav-link {
+  color: #f5e6d3;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.sidebar .nav-link:hover {
+  background-color: #f5e6d3;
+  color: #641c32;
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 991px) {
+  .sidebar {
+    min-height: auto;
+  }
+
+  #dashboard {
+    padding: 15px;
+  }
+
+  .top-navbar {
+    padding: 15px;
+  }
+
+  .top-navbar h1 {
+    font-size: 20px;
+  }
+}
+
+body {
+  background-color: #f7f3ed;
+  font-family: Arial, sans-serif;
+}
+
+#dashboard {
+  padding: 25px;
+}
+.summary-card {
+  background-color: #ffffff;
+  border: 1px solid #e5d5d0;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+.summary-card h5 {
+  color: #641c32;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+.summary-card h3 {
+  color: #641c32;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+.student-form-card {
+  background-color: #ffffff;
+  border: 1px solid #e5d5d0;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+.student-form-card label {
+  color: #641c32;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.student-form-card input {
+  border: 1px solid #d8c5c5;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+#addStudentBtn {
+  background-color: #641c32;
+  color: #ffffff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+#addStudentBtn:hover {
+  background-color: #8a304d;
+}
+.students-table {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 850px;
+}
+
+.students-table thead th {
+  background-color: #641c32;
+  color: #ffffff;
+}
+
+.students-table td {
+  padding: 12px;
+  vertical-align: middle;
+}
+.students-table tbody tr {
+  transition: 0.3s;
+}
+
+.students-table tbody tr:hover {
+  background-color: #f5e6d3;
+}
+
+.mercy-card {
+  background-color: #ffffff;
+  border: 1px solid #e5d5d0;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+.mercy-card h4 {
+  color: #641c32;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+#mercyBtn {
+  background-color: #641c32;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+#mercyBtn:hover {
+  background-color: #8a304d;
+  cursor: pointer;
+}
+#mercyReport {
+  background-color: #f7e9e8;
+  border: 1px solid #e5c5c5;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 15px;
+  color: #641c32;
+  min-height: 60px;
+}
+
+.summary-card .card-body {
+  padding: 0;
+}
+
+.summary-card h5 {
+  background-color: #641c32;
+  color: white;
+  padding: 12px;
+  margin: 0;
+  border-radius: 10px 10px 0 0;
+  font-size: 17px;
+  text-align: center;
+}
+
+.summary-card h3 {
+  color: #641c32;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 15px;
+  margin: 0;
+}
+.section-title {
+  background-color: #641c32;
+  color: white;
+  padding: 12px 15px;
+  margin: -10px -10px 20px;
+  border-radius: 10px 10px 0 0;
+  font-size: 18px;
+}
+
+.top-navbar h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.top-navbar p {
+  font-size: 15px;
+  margin: 0;
+}
+
+footer {
+  color: #641c32;
+  font-size: 16px;
+  font-weight: bold;
+  border-top: 1px solid #e5d5d0;
+}
+
+footer p {
+  margin: 0;
+}
