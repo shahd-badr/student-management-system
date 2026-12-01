@@ -226,17 +226,16 @@ mercyBtn.addEventListener("click", function () {
     return student.name;
   });
 
-  // عرض التقرير
   if (mercyCount === 0) {
     mercyReport.textContent = "لا يوجد طلاب مستحقون للرأفة";
   } else {
-   mercyReport.innerHTML = `
+    mercyReport.innerHTML = `
     <h5>تقرير لجنة الرأفة</h5>
     <p>عدد الطلاب المستحقين: ${mercyCount}</p>
     <p>أسماء الطلاب: <span id="mercyNames"></span></p>
     <p>متوسط الدرجات بعد الرأفة: ${averageAfterMercy.toFixed(2)}</p>
-`;
+  `;
 
-document.getElementById("mercyNames").textContent =
-    mercyNames.join("، ");
+    document.getElementById("mercyNames").textContent = mercyNames.join("، ");
+  }
 });
